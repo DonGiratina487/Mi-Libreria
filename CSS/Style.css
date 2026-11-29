@@ -17,7 +17,7 @@ body {
 }
 
 .contenedor-tabla::-webkit-scrollbar-thumb {
-    background: #00cc66;
+    background: green;
     border-radius: 4px;
 }
 

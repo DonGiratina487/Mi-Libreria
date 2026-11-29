@@ -4,6 +4,23 @@ body {
     font-family: 'Geist Pixel', sans-serif;
 }
 
+@media (max-width: 768px) {
+    img {
+        max-width: 100px;
+        max-height: 150px;
+    }
+    
+    table {
+        width: 100%;
+        display: block; 
+        overflow-x: auto;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+}
+
 #Encabezado {
     padding: 0px 0px 50px 0px;
     margin: 0px 0px 50px 0px;

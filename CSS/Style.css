@@ -2,6 +2,7 @@ body {
     background-color: black;
     color: green;
     font-family: 'Geist Pixel', sans-serif;
+    overflow-x: hidden;
 }
 
 .contenedor-tabla {

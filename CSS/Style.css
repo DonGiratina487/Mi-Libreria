@@ -1,0 +1,44 @@
+body {
+    background-color: black;
+    color: green;
+    font-family: 'Geist Pixel', sans-serif;
+}
+
+#Encabezado {
+    padding: 0px 0px 50px 0px;
+    margin: 0px 0px 50px 0px;
+    position: relative;
+}
+
+table {
+    border-style: outset;
+    border-color: green;
+    border-width: 5px;
+}
+
+th, td {
+    border-style: outset;
+    border-color: green;
+    border-width: 5px;
+    padding: 10px;
+}
+
+img {
+    max-width: 200px;
+    max-height: 300px;
+}
+
+a:link {
+    color: yellow;
+}
+a:visited {
+    color: purple;
+}
+a:hover {
+    text-decoration: underline;
+    text-decoration: overline;
+    text-shadow: 3px 3px 5px red;
+}
+a:active {
+    color: darkgreen;
+}

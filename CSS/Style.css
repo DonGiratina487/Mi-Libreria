@@ -4,21 +4,18 @@ body {
     font-family: 'Geist Pixel', sans-serif;
 }
 
-@media (max-width: 768px) {
-    img {
-        max-width: 100px;
-        max-height: 150px;
-    }
-    
-    table {
-        width: 100%;
-        display: block; 
-        overflow-x: auto;
-    }
-    
-    h1 {
-        font-size: 24px;
-    }
+.contenedor-tabla {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.contenedor-tabla::-webkit-scrollbar {
+    height: 8px;
+}
+.contenedor-tabla::-webkit-scrollbar-thumb {
+    background: #00cc66;
+    border-radius: 4px;
 }
 
 #Encabezado {

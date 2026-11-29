@@ -6,6 +6,7 @@ body {
 
 .contenedor-tabla {
     width: 100%;
+    max-width: 100vw;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
 }
@@ -13,9 +14,16 @@ body {
 .contenedor-tabla::-webkit-scrollbar {
     height: 8px;
 }
+
 .contenedor-tabla::-webkit-scrollbar-thumb {
     background: #00cc66;
     border-radius: 4px;
+}
+
+#Encabezado {
+    padding: 0px 0px 50px 0px;
+    margin: 0px 0px 50px 0px;
+    position: relative;
 }
 
 #Encabezado {
